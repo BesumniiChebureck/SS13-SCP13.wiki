@@ -5,7 +5,7 @@
 
 ***
 #### Навигация:
-[РУКОВОДСТВА](https://github.com/BesumniiChebureck/SS13-SCP13/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0) [старт гайд] [лор] [карта] [профессии] 
+||| [РУКОВОДСТВА](https://github.com/BesumniiChebureck/SS13-SCP13/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0) ||| [ВСЕЛЕННАЯ](https://github.com/BesumniiChebureck/SS13-SCP13/wiki/%D0%92%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F) ||| [карта] ||| [профессии] |||
 
 ***
 #### Последние обновления wiki:
