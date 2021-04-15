@@ -1,4 +1,4 @@
-![Логотип Фонда SCP](https://sun9-26.userapi.com/KFhP6aUUNYgYk38RET-IVOkSUjsg66mL_Jf1SQ/7B1-ZNn69JY.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/SCP_Foundation_%28emblem%29.svg/300px-SCP_Foundation_%28emblem%29.svg.png)
 
 # Описание цели
 
