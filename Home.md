@@ -1,4 +1,7 @@
 ![image_start](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/49e0adfb-b0db-4099-982b-77f9af5f2ed9/ddvvysb-92eb67fb-b911-42b6-bde6-1c033b2d1fd0.png/v1/fill/w_1063,h_752,q_70,strp/scp_1018_1_ru_by_kardalak_ddvvysb-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3siaGVpZ2h0IjoiPD0xNDE0IiwicGF0aCI6IlwvZlwvNDllMGFkZmItYjBkYi00MDk5LTk4MmItNzdmOWFmNWYyZWQ5XC9kZHZ2eXNiLTkyZWI2N2ZiLWI5MTEtNDJiNi1iZGU2LTFjMDMzYjJkMWZkMC5wbmciLCJ3aWR0aCI6Ijw9MjAwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.rnMqzhxFjmB3yeVzOCg1Hlgc-BYfBimtwm2_1qErlxw)
+
+***
+
 ### **Welcome to the SCP13-RU wiki!**
 ### **Добро пожаловать на главную страницу Wiki по серверу SCP13-RU.**
 #### Здесь вы можете ознакомится с гайдами, лором, списком профессий, а также полной картой Участка 53.
