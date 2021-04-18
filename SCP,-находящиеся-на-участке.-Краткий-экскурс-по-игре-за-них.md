@@ -28,6 +28,7 @@
 
 ### SCP-999
 Статья на вики ру-филиала: http://scpfoundation.net/scp-999
+![](https://cdn.discordapp.com/attachments/825390119006896168/833260552532525126/unknown.png)
 
 **Сложность игры:** Минимальная
 
