@@ -3,6 +3,9 @@
 _Самые важные статьи_
 
 ***
+[Главная страница](https://github.com/BesumniiChebureck/SS13-SCP13/wiki)
+***
+
 * [Вселенная](https://github.com/BesumniiChebureck/SS13-SCP13/wiki/%D0%92%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F)
 
   * [Фонд SCP](https://github.com/BesumniiChebureck/SS13-SCP13/wiki/%D0%A4%D0%BE%D0%BD%D0%B4-SCP)
