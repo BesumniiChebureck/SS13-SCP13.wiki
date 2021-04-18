@@ -27,7 +27,7 @@
 ## Безопасные объекты
 
 ### SCP-999
-![](https://cdn.discordapp.com/attachments/825390119006896168/833260785123852288/unknown.png)
+![](https://cdn.discordapp.com/attachments/825390119006896168/833261102804107274/unknown.png)
 
 Статья на вики ру-филиала: http://scpfoundation.net/scp-999
 
